@@ -1,0 +1,5 @@
+data/planner.sqlite
+data/runtime.json
+__pycache__/
+*.pyc
+.DS_Store
